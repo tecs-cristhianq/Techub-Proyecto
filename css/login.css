@@ -1,0 +1,39 @@
+/* Login fiel al Figma: tamaños en vw (lienzo de 1920 px). TEMA: Flexbox y Responsive */
+body{background:#000}
+.login{flex:1;display:flex;flex-direction:column;min-height:100vh}
+.login-img{position:relative;overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:2rem 1.5rem 3.5rem;background:radial-gradient(circle at 30% 85%,#06303f,#000 62%)}
+.login-img>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph-txt{position:absolute;inset:1rem;border:2px dashed #282f42;border-radius:20px;display:grid;place-content:center;text-align:center;color:#7d8ba3;gap:.3rem}
+.login-img.con-img .ph-txt{display:none}
+.login-txt{position:relative;z-index:2;width:100%}
+.logo-fila{display:flex;flex-direction:column;align-items:center;gap:.6rem}
+.logo-fila .logo-box{width:92px;height:92px;font-size:2.6rem}
+.nombre-web{font-weight:900;font-size:3rem;color:#fff;text-shadow:-5px 6px 0 rgba(12,10,10,.34)}.nombre-web span{color:#5fdcff}
+.login-txt h2{font-weight:700;color:#fff;line-height:.9;font-size:clamp(2.4rem,6.67vw,8rem)}.login-txt h2 span{color:#5fdcff}
+.login-txt p{color:#7d8ba3;font-size:clamp(1rem,2.08vw,2.5rem);margin:1.2rem 0 0}
+.login-form{position:relative;z-index:3;margin-top:-26px;border-radius:28px 28px 0 0;padding:2rem 1.5rem 1.5rem;background:linear-gradient(180deg,#0c1730,#0a1020)}
+.login-form h1{font-weight:700;color:#fff;font-size:clamp(1.9rem,2.5vw,3rem);margin-bottom:.6rem}
+.sub{color:rgba(217,217,217,.72);font-size:clamp(1.05rem,1.25vw,1.5rem);margin-bottom:1.6rem}
+.campo-l{display:block;width:100%;height:clamp(58px,4.17vw,80px);margin-bottom:1.1rem;padding:0 1.3rem;background:#1b2338;border:4px solid #282f42;border-radius:20px;color:#fff;font-family:inherit;font-size:clamp(1.05rem,1.25vw,1.5rem)}
+.campo-l::placeholder{color:#7d8ba3}.campo-l:focus{outline:0;border-color:#5fdcff;box-shadow:0 0 14px rgba(95,220,255,.35)}
+#ayuda{text-align:center;color:#7d8ba3;font-size:clamp(.95rem,1.25vw,1.5rem);margin:.2rem 0 1rem}
+#error{margin-bottom:1rem}
+.btn-ingresar{width:100%;height:clamp(60px,4.1vw,79px);border:0;border-radius:20px;background:linear-gradient(90deg,#5fdcff,#00c2f0);color:#000;font-family:inherit;font-weight:700;font-size:clamp(1.5rem,1.875vw,2.25rem);text-decoration:none;transition:.2s}
+.btn-ingresar:hover{box-shadow:0 0 22px rgba(95,220,255,.6);transform:translateY(-2px)}
+.fila-mant{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0;color:#7d8ba3;font-size:clamp(1rem,1.25vw,1.5rem)}
+.fila-mant a{color:#5fdcff;text-decoration:none}.fila-mant a:hover{text-decoration:underline}
+.mant{display:flex;align-items:center;gap:.7rem;cursor:pointer}.mant input{width:22px;height:22px;accent-color:#5fdcff}
+hr{border-color:#cfd6e6;opacity:.8;margin:1.2rem 0}
+.btn-activar{width:100%;height:clamp(58px,4.17vw,80px);border-radius:20px;background:#0c1730;border:4px solid #282f42;color:#fff;font-family:inherit;font-weight:700;font-size:clamp(1.05rem,1.25vw,1.5rem);transition:.2s}
+.btn-activar:hover{border-color:#5fdcff;box-shadow:0 0 16px rgba(95,220,255,.35)}
+.login-form footer{border:0;padding:0;text-align:left;color:#7d8ba3;font-size:clamp(.9rem,1.04vw,1.25rem);margin-top:1.3rem}
+.tecsup-logo{margin:.8rem auto 0;width:max-content;color:#00a6d6;font-weight:800;font-size:clamp(1.1rem,1.3vw,1.6rem)}
+@media(min-width:992px){
+.login{flex-direction:row}
+.login-img{flex:1;align-items:flex-start;justify-content:flex-end;padding:0 4vw 4vw}
+.login-form{flex:none;width:28.125vw;min-width:430px;margin:0;border-radius:0;padding:5vh 2.3vw 2.5vh;display:flex;flex-direction:column;justify-content:center}}
+.login-form .campo-ojo{margin-bottom:1.1rem}
+/* Celular: el texto del recuadro de imagen va arriba y no choca con el logo */
+@media(max-width:991.98px){
+.ph-txt{place-content:start center;padding-top:.8rem;font-size:.85rem}
+.login-img{padding-top:3.2rem}}

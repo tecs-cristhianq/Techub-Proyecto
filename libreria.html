@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TecHub - Librería & Trueque</title>
+<!-- TEMA: Bootstrap – versión 5.3.3 por CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap" rel="stylesheet">
+<link href="css/global.css" rel="stylesheet">
+<link href="css/libreria.css" rel="stylesheet">
+</head>
+<body data-pagina="libreria">
+<main class="contenido">
+<section class="banner d-flex flex-wrap align-items-center justify-content-between gap-3"><div><h1>Librería &amp; Trueque</h1><p>Intercambia o compra libros, apuntes y guías de estudio con otros alumnos</p></div><button class="btn btn-primary btn-lg" id="btnPublicar">+ Publicar libro</button></section>
+<section id="carrusel" class="carousel slide carousel-fade carrusel-grande" data-bs-ride="carousel" aria-label="Libros en venta">
+<div class="carousel-indicators" id="carruselInd"></div>
+<div class="carousel-inner" id="carruselItems"></div>
+<button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span><span class="visually-hidden">Anterior</span></button>
+<button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next"><span class="carousel-control-next-icon"></span><span class="visually-hidden">Siguiente</span></button></section>
+<label class="visually-hidden" for="buscarLibro">Buscar por título, autor o curso</label>
+<input class="form-control mb-3" id="buscarLibro" type="search" placeholder="Buscar por título, autor o curso....">
+<div class="d-flex flex-wrap gap-2 mb-3 align-items-center"><button class="chip activo" data-f="todos">Todos</button><button class="chip" data-f="trueque">♾️ Solo trueque</button><button class="chip" data-f="venta">🏷️ En venta</button><button class="chip" data-f="ciclo">📘 1er a 3er ciclo</button>
+<button class="chip" id="masFiltros" type="button">Más Filtros</button>
+<select class="form-select w-auto d-none" id="selCiclo" aria-label="Filtrar por ciclo"><option value="">Todos los ciclos</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+<section class="rejilla rejilla-4" id="listaLibros"></section></main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/libreria.js"></script>
+</body>
+</html>

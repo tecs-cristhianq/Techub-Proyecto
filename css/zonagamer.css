@@ -1,0 +1,14 @@
+/* Zona Gamer: tarjetas neón como en el Figma (borde brillante + resplandor). TEMA: Pseudoclases y Hover */
+.equipo{--neon:#00e5ff;border:2px solid var(--neon);background:rgba(217,217,217,.09);
+ box-shadow:0 0 18px 4px color-mix(in srgb,var(--neon) 35%,transparent),inset 0 0 22px 2px color-mix(in srgb,var(--neon) 22%,transparent)}
+.equipo:hover{transform:translateY(-5px);box-shadow:0 0 10px var(--neon),0 0 36px 8px color-mix(in srgb,var(--neon) 55%,transparent),inset 0 0 30px 4px color-mix(in srgb,var(--neon) 32%,transparent)}
+.equipo h3{font-weight:600;font-size:clamp(1.4rem,1.82vw,2.2rem);text-shadow:-4px 5px 0 rgba(12,10,10,.34)}
+.fila-juego{display:flex;align-items:center;gap:.8rem}.fila-juego b{font-size:1.2rem}
+.logo-juego{width:52px;flex:none;border-radius:50%;border:2px solid var(--neon);overflow:hidden;display:block;box-shadow:0 0 12px color-mix(in srgb,var(--neon) 60%,transparent)}
+.logo-juego .img-box{border-radius:0;font-size:1.5rem}
+.cupo{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.35);color:rgba(255,255,255,.5);font-family:Inter,sans-serif}
+.cupo.lleno{border:2px solid var(--neon);color:#fff;box-shadow:0 0 10px color-mix(in srgb,var(--neon) 55%,transparent)}
+.btn-unir{width:100%;height:60px;border-radius:15px;background:transparent;border:2px solid var(--neon);color:rgba(255,255,255,.8);font-family:Inter,sans-serif;font-size:1.1rem;transition:.25s;box-shadow:0 0 14px 2px color-mix(in srgb,var(--neon) 30%,transparent)}
+.btn-unir:hover{background:var(--neon);color:#000;font-weight:600;box-shadow:0 0 24px var(--neon)}
+.btn-unir.salir{border-color:#ff4d6d;color:#ff9aa8;box-shadow:0 0 14px 2px rgba(255,77,109,.3)}
+.btn-unir.salir:hover{background:#ff4d6d;color:#000;box-shadow:0 0 24px #ff4d6d}
